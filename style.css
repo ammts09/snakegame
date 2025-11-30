@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap');
+@font-face {
+  font-family: bitmap-sans;
+  src: url("fontes/04B_30__.TTF");
+}
+
+body{
+  background: url("imagens/baixados.gif");
+  background-position: center;
+  background-repeat: repeat;
+}
+.grid {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-wrap: wrap;
+  border: 10px groove #0f6607;
+  margin: 0 auto;
+  box-sizing: content-box;
+}
+
+.grid div {
+  width: 40px;
+  height: 40px;
+}
+
+.snake {
+  background: url(imagens/snake.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: blue !important;
+}
+
+.apple {
+  background-color: purple !important;
+}
+
+.sixtyfour{
+  font-family: "Sixtyfour", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 15pt;
+  color: rgb(121, 116, 185);
+}
+#x{
+  font-family: bitmap-sans;
+  color: rgb(0, 116, 44);
+  font-size: 50pt;
+  text-shadow: 2px 4px 3px #df0909;
+}
+.bg-black {
+  background-color: #000 !important;
+}
+.btn-play img {
+  width: 100px; /* tamanho que você quiser */
+  cursor: pointer;
+}
+.btn-play img:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+/*QUADRADINHOS*/
+.dark {
+  background-color: #1e1e1e;
+}
+
+.light {
+  background-color: #2a2a2a;
+}
